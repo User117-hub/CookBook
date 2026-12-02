@@ -1,0 +1,138 @@
+
+body {
+    background-color: #f8f7f2;
+    font-family: Arial, sans-serif;
+    color: #333b35;
+}
+
+/* Navbar */
+.navbar {
+    background-color: white;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: #527a60;
+    font-size: 23px;
+}
+
+.nav-link {
+    color: #444;
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #e5ecdf;
+    padding: 65px 15px;
+}
+
+.encabezado h1 {
+    color: #365b43;
+    font-weight: bold;
+}
+
+.encabezado p {
+    color: #626b62;
+    margin-top: 12px;
+}
+
+.buscador {
+    display: flex;
+    gap: 10px;
+    max-width: 500px;
+    margin: 25px auto 0;
+}
+
+.buscador input {
+    border: none;
+    padding: 12px;
+}
+
+.buscador button {
+    background-color: #527a60;
+    border: none;
+}
+
+/* Catálogo */
+main h2 {
+    color: #365b43;
+    font-weight: bold;
+}
+
+.receta {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.receta img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.receta .card-body {
+    padding: 20px;
+}
+
+.categoria {
+    color: #527a60;
+    background-color: #e5ecdf;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.receta .card-title {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.receta .card-text {
+    color: #737b73;
+    font-size: 14px;
+}
+
+.btn-ver {
+    background-color: #527a60;
+    color: white;
+    font-size: 13px;
+}
+
+.btn-ver:hover {
+    background-color: #365b43;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    color: #777;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Celulares */
+@media (max-width: 576px) {
+    .encabezado {
+        padding: 45px 15px;
+    }
+
+    .encabezado h1 {
+        font-size: 27px;
+    }
+
+    .buscador {
+        flex-direction: column;
+    }
+
+    .receta img {
+        height: 200px;
+    }
+}
