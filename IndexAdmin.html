@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CookBook - Recetario Digital</title>
+    <link rel="icon" href="img/logoCB.ico" type="image/x-icon"/>
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <img src="img/nombre.png" class="w-25">
+            <a type="button" id="btnCerrarSesion" class="btn btn-danger" onclick="cerrarSesion()">Cerrar sesión</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Encabezado -->
+        <header class="encabezado text-center">
+            <div class="container">
+                <h1>Inventario de recetas</h1>
+                <h3 id="bienvenidaUsuario"></h3>
+
+            </div>
+        </header>
+
+        <div class="container mt-2"> 
+        <h3 id="tituloP">Catalogo de recetas</h3>
+        <input type="hidden" id="recetaId">
+        <label>Nombre: </label>   
+        <input type="text" id="nombre">    
+        <label>Dificultad: </label>
+        <select id="dificultad">
+        <option value="Easy">Easy</option>
+        <option value="Medium">Medium</option>   
+        <option value="Hard">Hard</option>
+        </select>
+        <button type="button" class="btn btn-success" onclick="guardarReceta();" id="btnGuardar">Guardar</button>
+        <table class="table mt-3">
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th></th>
+                <th>Receta</th>
+                <th>Dificultad</th>
+                <th>Acciones</th>
+            </tr>
+            </thead>
+            <tbody id="tablaRecetas">
+            <tr>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+    </main>
+
+    <script src="js/recetasAdmin.js"></script>
+
+</body>
+</html>
