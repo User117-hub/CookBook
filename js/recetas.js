@@ -24,8 +24,8 @@ function mostrarRecetas() {
                     '<h5 class="card-title">' + receta.name + '</h5>' +
                     '<p class="card-text">' + receta.instructions[0] + '</p>' +
                     '<div class="d-flex justify-content-between align-items-center">' +
-                        '<small class="text-muted"> ' + receta.cookTimeMinutes + ' minutos</small>' +
-                        '<button class="btn btn-ver" onclick="verReceta()">Ver receta</button>' +
+                        '<small class="text-muted">' + receta.cookTimeMinutes + ' minutos</small>' +
+                        '<a href="vistaReceta.html?id=' + receta.id + '" class="btn btn-success btn-sm">Ver receta</a>' +
                     '</div>' +
                 '</div>' +
             '</div>';
