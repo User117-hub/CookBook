@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CookBook - Recetario Digital</title>
+    <link rel="icon" href="img/logoCB.ico" type="image/x-icon"/>
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <img src="img/nombre.png" class="w-25">
+            <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ModalLogin" href="#">Iniciar sesión</button>
+        </div>
+    </nav>
+
+    <!-- Detalle de receta -->
+    <main class="container my-5">
+        <div class="mb-3">
+            <a href="index.html" class="btn btn-outline-secondary btn-sm">Volver al catálogo</a>
+        </div>
+        <div id="detalle-receta"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>2026 CookBook - Recetario Digital</p>
+    </footer>
+
+    <!-- The Modal -->
+    <div class="modal" id="ModalLogin">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">Iniciar sesion</h4>
+                </div>
+                <div class="modal-body">
+                    <form action="IndexAdmin.html">
+                        <div class="mb-3 mt-3">
+                            <label for="usuario" class="form-label">Usuario:</label>
+                            <input type="email" class="form-control" id="usuario" name="usuario">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contrasena" class="form-label">Contraseña:</label>
+                            <input type="password" class="form-control" id="contrasena" name="contrasena">
+                        </div>
+                        <button type="button" class="btn btn-success" onclick="iniciarSesion()">Iniciar sesion</button>
+                    </form>
+                    <article>
+                        <p id="errorLogin" class="mensaje-error"></p>
+                    </article>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/vistaReceta.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
