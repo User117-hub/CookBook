@@ -145,18 +145,21 @@ footer p {
     .receta img {
         height: 200px;
     }
-}
 
-#nombre {
- width: 300px;   
- margin-right: 80px;
-}
-#dificultad{
-    width: 300px;
-    height: 30px;
-    margin-right: 350px;
-}
-#btnGuardar{
-    width: 115px;
-    border-radius: 10px;
+    #nombre,
+    #dificultad,
+    #btnGuardar {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    #dificultad {
+        height: 38px;
+    }
+
+    #tablaRecetas img {
+        width: 55px;
+        height: 55px;
+    }
 }
